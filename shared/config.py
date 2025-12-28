@@ -35,7 +35,7 @@ class Config:
         self.save_path = os.path.join(self.result_path, 'best.pt')
         self.log_path = os.path.join(self.result_path, 'log.txt')
         self.check_device()
-        if "iwslt_en_vi" in self.data_dir:
+        if "iwslt_en_vi" in self.data_dir or "demo" in self.data_dir:
             self.train_files = ("train.en", "train.vi")
             self.dev_files = ("tst2012.en", "tst2012.vi")
             self.test_files = ("tst2013.en", "tst2013.vi")

@@ -22,6 +22,7 @@ class Prepocessing:
 
         if os.path.exists(self.tokenizer.model_path):
             self.tokenizer.load()
+            print("loaded tokenizer")
         else:
             raise Exception("data loaded, not found tokenizer save.")
 
